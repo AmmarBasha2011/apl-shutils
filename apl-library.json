@@ -1,0 +1,20 @@
+{
+  "name": "shutils",
+  "package": "shutils",
+  "version": "1.0.0",
+  "title": "مكتبة shutils للغة APL",
+  "description": "مكتبة shutils للغة APL. كلمات عربية للغة APL تلف حزمة shutils.",
+  "entry": "shutils_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "shutils"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "shutils"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-shutils"
+}
